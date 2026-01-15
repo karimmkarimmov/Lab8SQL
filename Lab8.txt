@@ -1,0 +1,137 @@
+﻿--create Table Students(
+-- ID int identity(1,1) primary key,
+-- FullName nvarchar(100) not null,
+-- Birthday date not null
+
+
+--)
+--INSERT INTO Students (FullName, Birthday) VALUES
+--('Karim Karimov',   '2008-03-20'),
+--('Cemile Kerimova',   '2008-03-20'),
+--('Murad Muradov',   '1992-10-15'),
+--('Gunel Gunelova',  '2012-01-30'),
+--('Lara Croft','2001-09-18'),
+--('Ləman Orucova','2001-05-12'),
+--('Necmeddin Oruvov',    '1998-10-04'),
+--('Zəhra Allahverdiyeva',   '2000-04-08'),
+--('Eli Əliyev',   '2002-08-19'),
+--('Aydan Hüseynova','2001-06-02');
+
+
+--select * from students
+
+--select * from students where FullName like '%b%'
+
+--select * from students where year(birthday) < 2005
+
+--SELECT *
+--FROM Students
+--WHERE DATEADD(YEAR, 20, Birthday) < GETDATE();
+
+--alter table Students
+
+--add Email nvarchar(150)
+
+--UPDATE Students
+
+--SET Email = LOWER(REPLACE(FullName, ' ', '') + '@mail.com'
+
+--UPDATE Student
+
+--SET Email = 'kerim@mail.com'
+
+--WHERE Id = 3;
+
+--update Students set Email = 'kerimkerimov@gmail.com'
+
+--where ID = 3;
+
+--delete from students where ID = 7;
+
+--create table Course (
+--ID int  primary key,
+--Name nvarchar(100) not null
+
+--)
+--use Lab8
+--INSERT INTO Course (Name) VALUES
+--('Programlaşdırma'),
+--('Digital Marketing'),
+--('Data Analtika');
+
+--alter table Students
+
+--add   CourseId int
+
+--ALTER TABLE Students
+
+--ADD CONSTRAINT FK_Student_Course
+
+--FOREIGN KEY (CourseId)
+
+--REFERENCES Course(Id);
+
+--UPDATE Students SET CourseId = 1 WHERE Id IN (1,2,3); 
+
+--UPDATE Students SET CourseId = 2 WHERE Id IN (4,5,6); 
+
+--UPDATE Students SET CourseId = 3 WHERE Id IN (7,8,9,10); 
+
+--SELECT d.FullName AS StudentName,
+
+--       m.Name AS CourseName
+
+--FROM Students d
+
+--LEFT JOIN Course m
+
+--    ON d.CourseId = m.Id;
+
+
+--CREATE TABLE Shop
+--(
+--    Id INT IDENTITY(1,1) PRIMARY KEY,
+--    Name NVARCHAR(100) NOT NULL,
+--    Location NVARCHAR(100) NOT NULL
+--);
+
+
+--CREATE TABLE Category
+--(
+--    Id INT IDENTITY(1,1) PRIMARY KEY,
+--    Name NVARCHAR(100) NOT NULL
+--);
+
+
+--CREATE TABLE Product
+--(
+--    Id INT IDENTITY(1,1) PRIMARY KEY,
+--    Name NVARCHAR(100) NOT NULL,
+--    Count INT NOT NULL,
+--    ShopId INT,
+--    CategoryId INT,
+--    FOREIGN KEY (ShopId) REFERENCES Shop(Id),
+--    FOREIGN KEY (CategoryId) REFERENCES Category(Id)
+--);
+
+-- Shop-lar
+--INSERT INTO Shop (Name, Location) VALUES
+--('Bravo', 'Baku'),
+--('Bazar', 'Gəncə'),
+--('Oba', 'Agdam');
+
+
+--INSERT INTO Category (Name) VALUES
+--('İckiler'),
+--('Un Məmulatları'),
+--('Meyvə Tərəvəz');
+
+
+--INSERT INTO Product (Name, Count, ShopId, CategoryId) VALUES
+--('Cola', 15, 1, 1),       
+--('Bread', 8, 2, 2),         
+--('Apple', 20, 3, 3),        
+--('Tea', 5, 1, 1),           
+--('Cake', 12, 2, 2),         
+--('Apple', 18, 3, 3);       
+--select * from  Shop
